@@ -1,5 +1,5 @@
 ansible==1.9.1
-ecdsa==0.13
+ecdsa==0.19.2
 Jinja2==2.7.3
 MarkupSafe==0.23
 paramiko==1.15.2
